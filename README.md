@@ -1,4 +1,4 @@
-# Hi, I'm Lanna! 👋
+# Hi, I'm Lanna !
 
 I'm a Computation Arts student at Concordia University interested in software development, web development, and creative technology.
 
